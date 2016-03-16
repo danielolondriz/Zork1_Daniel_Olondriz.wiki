@@ -45,8 +45,7 @@ However, if the player got the handcuffs, he can handcuff the murderer after fig
 as a result, the player will obtain the key. If this is done, the player will have accomplished the
 true ending, where he can gather all the information through the captive murderer himself.
 
-![](https://lh3.googleusercontent.com/5rQCkDELrx2bPKplACbR3Om_nq0hqXD9LLoWUH5k7epS-6zs97qtHBP-HaargjLTko9x3MDXlM4Q-KkEqKGdXJZSxgyCF1zf9lNKTYEzI_eMzJaidX96X3ubqGX-QhQQSPcNZvji03Gl39lNzXdqM_q0cwI-wvgPNLtUa4cfefwG7iJfNu5zAc7bVVwbuIY94XSoBZjBRaIQWtDKGchyfkuuLVXJ1rY0UE4gtxePizvmsHcHTQeq6t1C6YGEab5kaOAtafkcU1dUUQOrKLPfxcknWsE0p-1WuV4KjghKduDv89ikYg1s5CvTDlfioVhEr07m80MsbXWFQmPZmVUcPvoYbDOei43kaSRDPA6F6Bj6rP0pMVkaM9njgc24qwWwrLoOxKtUgNhjE16iSEwYVItjPN4OR1HG7994ltuP51Wh94_u1qkzcujTx2KGdvLmNRp8piC-Qz5HKPYqPlN1dNUhJ7VFzxDWNZy7Tw0Sff5gyNSirXvjPgQ33JXq0EIiYWNRtMgQQKnxQ947ncf8Od4UkEoOzaSOFQRCpncCOH9cL9kUhJrRz-dFRwRfR2m_t-ZP=w704-h995-no)
-
+![](https://github.com/danielolondriz/Zork1_Daniel_Olondriz/blob/1cae79551d94d023c0dc670aa300194ef9d3a718/Zork1%20Map.jpg)
 
 **LIST OF ITEMS AND NPCS:**
 * Crowbar
