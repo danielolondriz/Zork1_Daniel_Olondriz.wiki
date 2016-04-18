@@ -50,12 +50,9 @@ true ending, where he can gather all the information through the captive murdere
 **LIST OF ITEMS AND NPCS:**
 * Crowbar
 * Flashlight
-* Handcuffs
-* Lever
 * Train ticket
-* Sharp dagger
-* Vending machine
-* Certain amount of money
+* Knife
+* Bag
 * Vending machine (NPC)
 * Murderer (NPC)
 
